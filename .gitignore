@@ -227,3 +227,15 @@ data/
 *.csv
 *.parquet
 .env
+
+# project specific
+data/
+*.csv
+*.parquet
+.env
+
+# project specific
+data/
+*.csv
+*.parquet
+.env

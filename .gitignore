@@ -239,3 +239,5 @@ data/
 *.csv
 *.parquet
 .env
+
+.ipynb_checkpoints/

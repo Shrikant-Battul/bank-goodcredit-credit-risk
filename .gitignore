@@ -241,3 +241,6 @@ data/
 .env
 
 .ipynb_checkpoints/
+
+# keep the small result tables in reports/
+!reports/*.csv

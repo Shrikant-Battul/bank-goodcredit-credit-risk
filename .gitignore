@@ -244,3 +244,6 @@ data/
 
 # keep the small result tables in reports/
 !reports/*.csv
+
+# keep the small result tables in reports/
+!reports/*.csv
